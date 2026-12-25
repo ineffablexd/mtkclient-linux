@@ -1,0 +1,7 @@
+wheel
+pyusb
+pycryptodome
+colorama
+shiboken6
+pyside6
+mock

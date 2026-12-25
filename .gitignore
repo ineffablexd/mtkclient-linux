@@ -1,0 +1,15 @@
+# Python virtual environment and bytecode
+code/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Runtime state, logs, and extracted device dumps
+logs/
+code/logs/
+code/.state/
+code/preloader_*.bin
+code/dump/
+*.bak
